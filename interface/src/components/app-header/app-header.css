@@ -1,0 +1,45 @@
+/* translucent, blurred bar that lets the dark‑blue clouds peek through */
+
+
+.app-menubar {
+    display: flex;
+    flex-direction: row;
+    background: rgba(0, 0, 15, 0.55);
+    border: none;
+    backdrop-filter: blur(6px) saturate(120%);
+    --menuitem-hover-bg: rgba(80, 120, 255, 0.15);
+}
+
+.app-menubar{
+    padding: 6px
+}
+    .p-menuitem-link {
+        color: var(--color-bg-light);
+        transition: color 0.2s;
+    }
+    .p-menuitem {
+        padding: 0 12px;
+    }
+.app-menubar .p-menuitem-link:hover,
+.app-menubar .p-menuitem.p-highlight > .p-menuitem-link {
+    color: var(--color-accent);
+    text-shadow: 0 0 6px var(--color-accent);
+}
+
+.neon-btn {
+    --glow: var(--color-accent);
+    border-color: var(--glow);
+    box-shadow: 0 0 6px var(--glow);
+}
+.neon-btn:hover {
+    background: var(--glow);
+    color: var(--color-button-hover);
+}
+
+.socials{
+    display: flex;
+    justify-content: center;
+}
+    a{
+        margin: 10px;
+    }

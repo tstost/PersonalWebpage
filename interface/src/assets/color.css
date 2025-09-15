@@ -1,0 +1,25 @@
+:root {
+    /* Base palette */
+    --color-bg-dark: #242424;
+    --color-bg-light: #ffffff;
+
+    --color-surface-dark: #1a1a1a;
+    --color-surface-light: #f9f9f9;
+
+    --color-text-dark: rgba(255, 255, 255, 0.87);
+    --color-text-light: #213547;
+    --color-text-muted: #888;
+
+    /* Brand / accent */
+    --color-link: #646cff;
+    --color-link-hover: #535bf2;
+    --color-link-hover-light: #747bff;
+
+    --color-button-hover: #101020;
+    --color-accent: #5fa8ff;
+    --color-accent-glow: rgba(95, 168, 255, 0.6);
+    --color-menu-hover-bg: rgba(80, 120, 255, 0.15);
+
+    /* Utility */
+    --color-focus-outline: -webkit-focus-ring-color;
+}
